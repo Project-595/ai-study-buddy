@@ -591,3 +591,20 @@ footer {
 .tips-section p {
     color: #64748b;
 }
+
+
+.footer-links {
+    margin-top: 12px;
+}
+
+.footer-links a {
+    color: #a5b4fc;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
